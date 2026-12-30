@@ -17,3 +17,10 @@ Atualizar: editar P no Apps Script, correr setupCrivo, espelhar ativos no index.
 - Sheets Catalogo: 18 ativos (XM5 + Baseus). Apps Script inacessível nesta conta (404) — correr setupCrivo na conta dona para espelhar.
 - Amazon: via afiliados.amazon.es (sem PT); registo exige dados fiscais/pagamento — não feito. SHEIN: pt.shein.com/affiliate-a-427.html, 10-20%, cookie 30d — não registado. IKEA: sem programa PT confirmado (só ES); manter link direto marcado sem afiliado.
 - Sem dados fiscais/bancários/pagamentos introduzidos.
+
+## Afiliados 2026-12-30 (3ª vaga)
+- Filtro forte casa/tech: badge >=4,5, >=50 reviews verificadas, foto, link direto + afiliado, descrição <=15 palavras.
+- AliExpress Portals ATIVO (+7): Xiaomi TV Box S 3rd Gen 4,8/5689 100,24 EUR _c4K4A9sk; XPPen Deco Mini7 V2 4,9/136 48,01 EUR _c2zMYuCg; Caixa areia automática 65L 4,7/322 149,51 EUR _c41DHOFI; EAFC Jump Starter 4,7/3560 24,92 EUR _c2wC3VxK; Magcubic HY300 Pro 4,7/834 43,32 EUR _c3ZMDePA; 70mai A500S 4,8/431 94,25 EUR _c2xP0nra; Monitor bebé VB603 4,8/233 56,57 EUR _c31IWrgG.
+- eBay Partner ATIVO campid 5339297962 (+3, usados): Dyson V8 Advanced 5,0/65 143,19 EUR itm/267592100895; Sony WH-1000XM4 5,0/178 202,46 EUR itm/266777637085; Bose QuietComfort 45 4,5/89 117,52 EUR itm/840206478537.
+- Awin: pendente, 0 novos links ativados nesta vaga.
+- Sheets Catalogo linhas 20-29; index.html commit 1fe1b8f. Sem dados fiscais/bancários introduzidos.
