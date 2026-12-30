@@ -231,3 +231,9 @@ export function getRelatedProducts(product: Product, limit = 3): Product[] {
   return PRODUCTS.filter((p) => p.id !== product.id && (p.categoria === product.categoria || p.pais === product.pais))
     .slice(0, limit)
 }
+// Afiliados Crivo: Worten via Awin + expansão PT
+PRODUCTS.forEach((p) => { if (p.loja === 'Worten') p.link = 'https://www.awin1.com/cread.php?awinmid=99897&awinaffid=3206811&ued=' + encodeURIComponent(p.link) })
+PRODUCTS.push(
+  { id: 13, slug: 'auriculares-sony-wf-c510-preto', nome: 'Auriculares Sony WF-C510 Preto', categoria: 'Áudio', pais: 'PT', loja: 'Worten', classificacao: 4.7, classificacaoFormatada: '4,7', avaliacoes: 81, preco: '34,99 €', precoNum: 34.99, moeda: 'EUR', descricao: 'Auriculares leves, som claro e bateria longa para música diária sem fios.', foto: 'https://www.worten.pt/i/c3d61b4377f0e5f096ac6ef4865ac04680ee135b', link: 'https://www.awin1.com/cread.php?awinmid=99897&awinaffid=3206811&ued=' + encodeURIComponent('https://www.worten.pt/produtos/auriculares-sony-wf-c510-bluetooth-true-wireless-in-ear-microfone-preto-8113029') },
+  { id: 14, slug: 'auscultadores-sony-wh-1000xm5', nome: 'Auscultadores Sony WH-1000XM5', categoria: 'Áudio', pais: 'PT', loja: 'Worten', classificacao: 4.6, classificacaoFormatada: '4,6', avaliacoes: 160, preco: 'desde 169,39 €', precoNum: 169.39, moeda: 'EUR', descricao: 'Cancelamento de ruído premium e som detalhado para viagens e trabalho concentrado.', foto: 'https://www.worten.pt/i/5dd7103c74abe76cd27ecf05684c878ebcd268ec', link: 'https://www.ebay.es/sch/i.html?_nkw=Sony+WH-1000XM5+nuevo&mkcid=1&mkrid=1185-53479-19255-0&siteid=186&campid=5339297962&customid=crivo45&toolid=10001&mkevt=1' },
+)
