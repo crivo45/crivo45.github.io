@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://crivo45.netlify.app/sitemap.xml
