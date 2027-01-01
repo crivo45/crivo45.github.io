@@ -129,7 +129,7 @@ function card(p,rank){const a=el('article','card');const photo=el('div','photo')
  if(rank)photo.append(el('span','rank','#'+rank));
  const badge=el('span','badge');const bs=el('b','','★ '+String(p[4]).replace('.',','));badge.append(bs,document.createTextNode(' · '+reviewsOf(p).toLocaleString(state.market==='BR'?'pt-BR':'pt-PT')+' avaliações'));photo.append(badge);a.append(photo);
  const body=el('div','body');body.append(el('div','meta',categoryOf(p)+' · '+String(p[3]||'')));body.append(el('h3','',String(p[0]||'')));body.append(el('p','desc',String(p[7]||'')));body.append(el('div','price',String(p[6]||'')));
- const buy=el('a','buy','Ver na loja');buy.href=productUrl(p);buy.target='_blank';buy.rel='sponsored nofollow noopener';body.append(buy);body.append(el('p','micro','Abre loja parceira · link afiliado'));a.append(body);return a}
+ const buy=el('a','buy','Ver na loja');buy.href=productUrl(p);buy.target='_blank';buy.rel='sponsored nofollow noopener';body.append(buy);a.append(body);return a}
 function renderCats(){const nav=document.getElementById('catList');nav.replaceChildren();const total=visibleProducts(state.market).length;
  const mk=(label,count,view,cat)=>{const b=el('button','cat');b.type='button';b.append(el('span','',label),el('span','n',String(count)));const current=state.view===view&&(view!=='category'||state.category===cat);b.setAttribute('aria-pressed',current?'true':'false');
  b.onclick=()=>{state.view=view;state.category=cat||null;state.shown=PAGE_SIZE;renderApp()};nav.append(b)};
